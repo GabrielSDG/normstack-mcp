@@ -1,0 +1,9 @@
+﻿# Smithery.ai Remote MCP Server Configuration for NormStack
+runtime: remote
+url: https://normstack.io/mcp
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties: {}
+    required: []
