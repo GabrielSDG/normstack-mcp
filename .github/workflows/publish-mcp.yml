@@ -1,4 +1,4 @@
-﻿name: Publish to Official MCP Registry
+name: Publish to Official MCP Registry
 
 on:
   workflow_dispatch:

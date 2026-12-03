@@ -1,4 +1,4 @@
-﻿# NormStack MCP Server — Deterministic Web Compliance Auditor
+# NormStack MCP Server — Deterministic Web Compliance Auditor
 
 [![NormStack Compliance Score](https://normstack.io/api/badge/normstack.io.svg)](https://normstack.io/site/normstack.io)
 [![Remote MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-10b981)](https://normstack.io/mcp-server)

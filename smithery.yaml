@@ -1,4 +1,4 @@
-﻿# Smithery.ai Remote MCP Server Configuration for NormStack
+# Smithery.ai Remote MCP Server Configuration for NormStack
 runtime: remote
 url: https://normstack.io/mcp
 startCommand:
