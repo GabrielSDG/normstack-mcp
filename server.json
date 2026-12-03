@@ -1,8 +1,8 @@
 ﻿{
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.GabrielSDG/normstack-mcp",
-  "title": "NormStack — Web Compliance Auditor (WCAG 2.2, EAA, EU AI Act, GDPR & OWASP)",
-  "description": "Free public Remote MCP Server for deterministic 4-pillar web compliance auditing: WCAG 2.2 / EAA / ADA Title II accessibility, EU AI Act Article 50 AI transparency, GDPR/LGPD pre-consent trackers & Google Consent Mode v2, and OWASP security headers.",
+  "title": "NormStack Web Compliance Auditor",
+  "description": "Free 4-pillar web compliance auditor MCP: WCAG 2.2/EAA, EU AI Act Art. 50, GDPR/LGPD & OWASP.",
   "version": "1.0.0",
   "websiteUrl": "https://normstack.io/mcp-server",
   "repository": {
