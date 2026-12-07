@@ -42,13 +42,16 @@ Official **Remote Model Context Protocol (MCP) Server** for **[NormStack](https:
 }
 ```
 
-## Available MCP Tools
+## Available MCP Tools (v2.0.0 — Closed-Loop Remediation Workflow)
 
 | Tool | Description |
 | :--- | :--- |
 | `audit_website_compliance` | Deterministic 4-pillar audit of any public URL → returns score (`0–100`), Grade (`A+`–`F`), ranked code fixes, shareable live report URL, 7-file Fix Kit link, and live SVG trust badge (automatically saved to your `/dashboard`). |
 | `crawl_site_compliance` | Multi-page crawl (up to 5 pages on Starter, up to 10 pages on Pro/Agency) → site-wide compliance score & weakest pages. |
-| `get_compliance_badge_and_checklist` | Live embeddable SVG Trust Badge (`Markdown` + `HTML`) + tailored compliance checklists for startups, creators/influencers, web & advertising agencies, e-commerce, EU AI Act, ADA Title II, and GDPR/LGPD. |
+| `get_compliance_badge_and_checklist` | Live embeddable SVG Trust Badge (`Markdown` + `HTML`), public Trust Center URL, and tailored compliance checklists for startups, creators/influencers, web & advertising agencies, e-commerce, EU AI Act, ADA Title II, and GDPR/LGPD. |
+| `list_workspace_regressions` | Lists monitored domains in your authenticated workspace with score regressions, below-threshold alerts, and Third-Party Script/Header Drift Radar events (strict tenant isolation). |
+| `get_fix_patch_for_finding` | Returns exact drop-in remediation code patches (`_headers`, `vercel.json`, `security.txt`, `robots.txt`, `llms.txt`, EAA/AI Act statements, WCAG snippets) for an owned scan or domain, optionally filtered by `ruleId` (strict anti-IDOR ownership verification). |
+| `verify_remediation_live` | Re-audits a staging or production URL after applying fixes, diffs against your workspace baseline scan, confirms resolved findings and zero unauthorized drift, updates your monitored site, and returns a SHA-256 Trust Center attestation proof. |
 
 ## Quick Live Test (curl)
 

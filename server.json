@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.GabrielSDG/normstack-mcp",
   "title": "NormStack Web Compliance Auditor",
-  "description": "4-pillar web compliance MCP (WCAG 2.2/EAA, EU AI Act, GDPR/LGPD, OWASP). Requires NormStack API key.",
-  "version": "1.2.0",
+  "description": "Closed-loop 4-pillar compliance MCP v2.0 (WCAG/EAA, EU AI Act, GDPR, OWASP + live verify).",
+  "version": "2.0.0",
   "websiteUrl": "https://normstack.io/mcp-server",
   "icons": [
     {
