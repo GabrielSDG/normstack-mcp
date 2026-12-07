@@ -1,0 +1,30 @@
+{
+  "name": "normstack-mcp",
+  "version": "2.1.0",
+  "description": "Zero-dependency MIT stdio-to-Streamable-HTTP bridge for the official NormStack Remote MCP Server (https://normstack.io/mcp).",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.mjs",
+  "bin": {
+    "normstack-mcp": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://normstack.io/mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GabrielSDG/normstack-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wcag",
+    "accessibility",
+    "eu-ai-act",
+    "gdpr",
+    "owasp",
+    "compliance",
+    "normstack"
+  ]
+}
