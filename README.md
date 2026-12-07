@@ -2,7 +2,7 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/gabrielsdg/normstack-mcp)
 [![SealKeeper SEAL](https://api.sealkeeper.run/v1/agents/s2slyvqxGc8DQFk6-wJL2msBySlil6BUOpPildILno4/badge.svg)](https://sealkeeper.run/agents/normstack.io/normstack-io)
-[![MCPTRY Security A](https://img.shields.io/badge/MCPTRY-Security%20A-10b981)](https://mcptry.com/servers/io.github.GabrielSDG/normstack-mcp)
+[![mcptry](https://mcptry.com/badge/io.github.GabrielSDG/normstack-mcp)](https://mcptry.com/servers/io.github.GabrielSDG/normstack-mcp)
 
 [![NormStack Compliance Score](https://normstack.io/api/badge/normstack.io.svg)](https://normstack.io/site/normstack.io)
 [![Remote MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-10b981)](https://normstack.io/mcp-server)
